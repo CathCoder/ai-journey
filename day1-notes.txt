@@ -1,0 +1,182 @@
+LLM = predicts next token
+Tokens = small pieces of text
+Embeddings = numbers representing meaning
+
+
+python -m venv venv
+venv\Scripts\activate
+pip install numpy pandas openai
+
+
+🌱 DAY 1 – Easy Walkthrough
+
+Topics:
+1️⃣ What is LLM
+2️⃣ Tokens
+3️⃣ Embeddings
+4️⃣ Python + VS Code setup
+5️⃣ Create GitHub repo (ai-journey)
+
+1️⃣ What is an LLM? (Very Simple)
+LLM = Large Language Model
+
+Think of an LLM like a super-smart autocomplete 🧠✍️
+
+When you type:
+
+“Angular is a …”
+
+It predicts:
+
+“frontend framework”
+
+It does NOT think like humans.
+It only:
+👉 looks at previous words
+👉 predicts the next best word
+
+Real-life Example
+
+Like WhatsApp suggestions:
+
+“Good m…” → “morning”
+
+LLM does this — but 10,000x smarter.
+
+Important Point (Remember This)
+
+❌ LLM does NOT understand meaning
+✅ It understands patterns in language
+
+2️⃣ What are Tokens? (Very Important)
+Token = Small pieces of text
+
+Example sentence:
+
+“I love AI”
+
+LLM sees it as:
+
+"I" | "love" | "AI"
+
+
+Each piece = token
+
+Another Example
+
+“ChatGPT is amazing”
+
+Tokens might be:
+
+"Chat" | "G" | "PT" | " is" | " amazing"
+
+
+👉 Tokens are not always full words
+
+Why Tokens Matter?
+
+Because:
+
+LLM pricing = based on tokens
+
+LLM memory = based on tokens
+
+Long prompt = more tokens
+
+📌 Rule to remember:
+
+More tokens = more cost + more delay
+
+3️⃣ What are Embeddings? (Easy Visual)
+Simple Meaning:
+
+Embeddings = numbers that represent meaning
+
+LLM cannot understand words.
+It understands numbers only 🔢
+
+Example
+
+Words converted to vectors (numbers):
+
+Word	Embedding
+cat	[0.12, 0.45, 0.88]
+dog	[0.13, 0.44, 0.87]
+car	[0.90, 0.10, 0.20]
+
+👉 cat & dog are close
+👉 car is far
+
+Why Embeddings Are Powerful?
+
+They help AI:
+
+Find similar text
+
+Search documents
+
+Power RAG systems
+
+📌 Embeddings = backbone of Agentic AI memory
+
+4️⃣ Setup Python + VS Code (Step-by-Step)
+✅ Step 1: Install Python
+
+Download Python 3.11
+
+✔️ Tick “Add Python to PATH”
+
+Check:
+
+python --version
+
+✅ Step 2: Install VS Code
+
+Install VS Code
+
+Install extensions:
+
+Python
+
+Pylance
+
+✅ Step 3: Create Project Folder
+mkdir ai-journey
+cd ai-journey
+
+✅ Step 4: Create Virtual Environment
+python -m venv venv
+
+
+Activate:
+
+Windows
+
+venv\Scripts\activate
+
+
+Linux/Mac
+
+source venv/bin/activate
+
+✅ Step 5: Install Basic Libraries
+pip install numpy pandas openai
+
+5️⃣ Create GitHub Repo (Very Easy)
+Step 1
+
+Open GitHub
+
+Create repo → ai-journey
+
+Public
+
+No README (for now)
+
+Step 2: Connect Local Repo
+git init
+git add .
+git commit -m "Day 1: project setup"
+git branch -M main
+git remote add origin <your-repo-url>
+git push -u origin main
